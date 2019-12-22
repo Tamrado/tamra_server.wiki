@@ -8,3 +8,4 @@
 ***
 
 1. [Post](https://github.com/juhyeon96/Sns-timeline/wiki/Post)
+2. [Comment](https://github.com/juhyeon96/Sns-timeline/wiki/Comment)
