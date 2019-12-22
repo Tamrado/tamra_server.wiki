@@ -3,6 +3,8 @@
   
 :heavy_check_mark: Most of general-Document is represented by Swagger.  
 :heavy_check_mark: I plan to post swagger-url after deploy.  
-:heavy_check_mark: So: In wiki, there are information that required attention. 
+:heavy_check_mark: So: In wiki, there is information that required attention. 
 
 ***
+
+1. [Post](https://github.com/juhyeon96/Sns-timeline/wiki/Post)
