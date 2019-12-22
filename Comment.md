@@ -27,3 +27,29 @@ Response Body
   "commentId": 13
 }
 ```
+
+## Read Comment-List : 1개 게시글 내 댓글 목록
+
+Response Body
+```
+{
+  "first": true,
+  "last": true,
+  "contentlist": [
+    {
+      "postId": 17,
+      "author": "주현",
+      "profile": "temp-url: aws s3",
+      "content": "댓글 내용",
+      "timestamp": "2019.12.04"
+    },
+    {
+      "postId": 17,
+      "author": "주현",
+      "profile": "temp-url: aws s3",
+      "content": "두번째 댓글 내용",
+      "timestamp": "30분 전"
+    }
+  ]
+}
+```
