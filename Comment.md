@@ -53,3 +53,5 @@ Response Body
   ]
 }
 ```
+
+:heavy_check_mark: HTTP Method, api, url 관련 세부 문서는 swagger에서 관리합니다.
