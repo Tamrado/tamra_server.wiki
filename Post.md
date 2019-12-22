@@ -45,7 +45,7 @@ Response Body
 {
   "postId": 17,
   "author": "주현",
-  "profile": "https://repotimeline.s3.ap-northeast-2.amazonaws.com/userImage/wngus",
+  "profile": "temp-url: aws s3",
   "content": "이거는 퍼블릭글 2222222 ",
   "showLevel": "public",
   "timestamp": "2019.12.04",
