@@ -4,9 +4,22 @@
 Request Body
 ```
 {
-  "content": "글 작성하기",
-  "files": [], // 이미지 있을 경우 삽입
-  "showLevel": "public"
+  "content": "친구 태그걸어서 테스트 중~~~",
+  "files": [
+    {
+    "original": "temp-url: aws s3",
+    "thumbnail": "temp-url: aws s3"
+     }
+  ],
+  "showLevel": "followers",
+  "tags": [
+    {
+    "thumbnail": "temp-url: aws s3",
+    "username": "hereforuserId",
+    "nickname": "정다은",
+    "comment": "comment content"
+  }
+  ]
 }
 ```
 
@@ -49,7 +62,13 @@ Response Body
   "content": "이거는 퍼블릭글 2222222 ",
   "showLevel": "public",
   "timestamp": "2019.12.04",
+  "totalTag": 1,
   "totalComment": 2,
+  "totalLike": 0,
+  "profile": {
+    "name": "주현",
+    "profile": "https://repotimeline.s3.ap-northeast-2.amazonaws.com/userImage/wngus"
+  },
   "files": [
     {
       "original": "temp-url: aws s3",
@@ -66,6 +85,14 @@ Response Body
     {
       "original": "temp-url: aws s3",
       "thumbnail": "temp-url: aws s3"
+    }
+  ]
+  "tags": [
+    {
+      "thumbnail": "temp-url: aws s3",
+      "username": "wjdekdms",
+      "nickname": "정다은",
+      "comment": "dgdsdg"
     }
   ]
 }
