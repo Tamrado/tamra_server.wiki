@@ -90,9 +90,9 @@ Response Body
   "tags": [
     {
       "thumbnail": "temp-url: aws s3",
-      "username": "wjdekdms",
+      "username": "hereforuserId",
       "nickname": "정다은",
-      "comment": "dgdsdg"
+      "comment": "comment content"
     }
   ]
 }
