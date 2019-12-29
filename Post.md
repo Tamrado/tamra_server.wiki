@@ -5,12 +5,6 @@ Request Body
 ```
 {
   "content": "친구 태그걸어서 테스트 중~~~",
-  "files": [
-    {
-    "original": "temp-url: aws s3",
-    "thumbnail": "temp-url: aws s3"
-     }
-  ],
   "showLevel": "followers",
   "tags": [
     {
@@ -26,7 +20,7 @@ Request Body
 Response Body
 ```
 {
-  "imageNum": 0,
+  "tagNum": 1,
   "postId": 38
 }
 ```
