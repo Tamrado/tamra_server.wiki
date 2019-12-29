@@ -108,6 +108,7 @@ response body
 sender/ category : [front-end 예시] 
                     1. category == like 일때 : sender님이 좋아한 게시물입니다. 
                     2. category == comment 일때 : sender님이 댓글을 남기셨습니다.
+                    3. category == post 일때 : 나 or 내가 팔로한 회원이 쓴 글일 경우
 
 feed : 게시글 본문에 대한 내용/ 이미지/ 태그/ 댓글 수/ 좋아요 수/ 업로드 시기 등
 
