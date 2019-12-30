@@ -9,8 +9,12 @@ response body
   "last": true,
   "contentlist": [
     {
-      "sender": "wngus",
+      "sender": {
+        "nickname": "주현",
+        "username": "wngus"
+      },
       "category": "comment",
+      "message": "주현님이 이 게시물에 댓글을 남겼습니다.",
       "feed": {
         "postId": 44,
         "content": "남이 쓴 public 글입니다",
@@ -26,6 +30,7 @@ response body
         "files": [],
         "tags": []
       },
+      "profileId": "pizza",
       "comment": [
         {
           "postId": 44,
@@ -39,8 +44,12 @@ response body
       ]
     },
     {
-      "sender": "rlatnrms",
+      "sender": {
+        "nickname": "김수근",
+        "username": "rlatnrms"
+      },
       "category": "post",
+      "message": "",
       "feed": {
         "postId": 46,
         "content": "김수근이 쓴 프라이빗 글",
@@ -56,11 +65,16 @@ response body
         "files": [],
         "tags": []
       },
+      "profileId": "rlatnrms",
       "comment": []
     },
     {
-      "sender": "rlatnrms",
+      "sender": {
+        "nickname": "김수근",
+        "username": "rlatnrms"
+      },
       "category": "post",
+      "message": "",
       "feed": {
         "postId": 47,
         "content": "김수근이 쓴 팔로우 글",
@@ -76,11 +90,16 @@ response body
         "files": [],
         "tags": []
       },
+      "profileId": "rlatnrms",
       "comment": []
     },
     {
-      "sender": "wngus",
+      "sender": {
+        "nickname": "주현",
+        "username": "wngus"
+      },
       "category": "like",
+      "message": "주현님이 이 게시물을 좋아합니다.",
       "feed": {
         "postId": 44,
         "content": "남이 쓴 public 글입니다",
@@ -96,6 +115,7 @@ response body
         "files": [],
         "tags": []
       },
+      "profileId": "pizza",
       "comment": []
     }
   ]
@@ -112,5 +132,6 @@ sender/ category : [front-end 예시]
 
 feed : 게시글 본문에 대한 내용/ 이미지/ 태그/ 댓글 수/ 좋아요 수/ 업로드 시기 등
 
-comment : category == comment 일때 sender가 쓴 댓글 '만' 담음 (참고 : 친구의 댓글을 알려주는 페이스북 뉴스피드)
+comment : category == comment 일때 sender가 쓴 댓글 '만' 담음 
+         (참고 : 친구의 댓글을 알려주는 페이스북 뉴스피드)
 ```
