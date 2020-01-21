@@ -2,8 +2,9 @@
 
   
 :heavy_check_mark: Most of general-Document is represented by Swagger.  
-:heavy_check_mark: I plan to post swagger-url after deploy.  
-:heavy_check_mark: So: In wiki, there is information that required attention. 
+:heavy_check_mark: Swagger : http://15.164.170.252:8080/swagger-ui.html#!
+
+:heavy_check_mark: In wiki, there is information that required attention. 
 
 ***
 
